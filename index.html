@@ -31,7 +31,7 @@ footer{margin-top:40px;color:var(--dim);font-size:12px;border-top:1px solid var(
 <main>
 <header>
   <h1>TSUKUMO CODE</h1>
-  <span class="ver" id="subtitle">プライバシーポリシー v1.1</span>
+  <span class="ver" id="subtitle">プライバシーポリシー v1.2</span>
   <nav aria-label="language">
     <button type="button" data-lang="ja" aria-pressed="true">日本語</button>
     <button type="button" data-lang="en" aria-pressed="false">English</button>
@@ -40,7 +40,7 @@ footer{margin-top:40px;color:var(--dim);font-size:12px;border-top:1px solid var(
 <section id="ja" lang="ja">
 <p><b>開発元:</b> 帝国電脳遊戯 (Imperial Games) (以下「当方」)</p>
 <p><b>対象:</b> PC ゲーム『TSUKUMO CODE』(Steam 版・以下「本ゲーム」)</p>
-<p><b>施行日:</b> 2026年10月8日</p>
+<p><b>施行日:</b> 2026年10月8日 (v1.2 改定: 2026年11月11日)</p>
 <h2>1. 基本方針</h2>
 <p>本ゲームはアカウント登録なしで遊べます。当方が受け取る情報は、プレイヤーが<b>同意した場合のみ送られる匿名の不具合情報</b>と、プレイヤーが<b>自分で送信ボタンを押した意見・アンケート</b>だけです。氏名・メールアドレス・Steam アカウントの識別子・セーブデータの中身を当方のサーバーへ送ることはありません。広告・行動分析のための第三者 SDK は使っていません。</p>
 <h2>2. 当方が受け取る情報</h2>
@@ -53,7 +53,8 @@ footer{margin-top:40px;color:var(--dim);font-size:12px;border-top:1px solid var(
 </ul>
 <h3>2.2 意見・アンケート (送信ボタンを押した内容だけ)</h3>
 <ul>
-<li><b>内容:</b> 評価 (星)、区分、自由記述、ゲームのバージョン、表示言語、匿名 ID。</li>
+<li><b>内容:</b> 評価 (星)、区分、自由記述、ゲームのバージョン、表示言語、匿名 ID、送信時の進み具合 (到達したステージ番号、隊の最大レベル、所持装備の最高レア度、初回起動からの日数、起動回数)。</li>
+<li>進み具合は数値のみで、セーブデータの中身 (所持品の一覧など) は送りません。</li>
 <li>自由記述に個人情報を書かないようお願いします。書かれた場合も当方は本人確認や返信には使いません。</li>
 </ul>
 <h3>2.3 Steam を通じて扱う情報</h3>
@@ -65,7 +66,7 @@ footer{margin-top:40px;color:var(--dim);font-size:12px;border-top:1px solid var(
 <ul>
 <li>セーブデータとその世代バックアップ: <code>%APPDATA%\tsukumo-code-game</code></li>
 <li>不具合の記録 (端末内のログ): 同フォルダ内 <code>logs\error.log</code></li>
-<li>設定 (音量・言語・同意の状態・匿名 ID)</li>
+<li>設定 (音量・言語・同意の状態・匿名 ID・初回起動日・起動回数)</li>
 </ul>
 <p>これらはプレイヤーの端末にだけあり、削除はフォルダごと消すことでできます (セーブも消えます)。</p>
 <h2>3. 利用目的</h2>
@@ -101,7 +102,7 @@ footer{margin-top:40px;color:var(--dim);font-size:12px;border-top:1px solid var(
 <section id="en" lang="en" hidden>
 <p><b>Developer:</b> Imperial Games (帝国電脳遊戯) ("we")</p>
 <p><b>Applies to:</b> the PC game <i>TSUKUMO CODE</i> (Steam edition, "the Game")</p>
-<p><b>Effective:</b> October 8, 2026</p>
+<p><b>Effective:</b> October 8, 2026 (v1.2 revision: November 11, 2026)</p>
 <h2>1. Summary</h2>
 <p>The Game needs no account. The only information we receive is <b>anonymous crash information sent only if you opt in</b>, and <b>feedback or survey answers you submit yourself by pressing the send button</b>. We never send your name, e-mail address, Steam identifiers, or the contents of your save data to our servers. The Game contains no advertising or behavioral-analytics SDKs.</p>
 <h2>2. Information we receive</h2>
@@ -114,7 +115,8 @@ footer{margin-top:40px;color:var(--dim);font-size:12px;border-top:1px solid var(
 </ul>
 <h3>2.2 Feedback and surveys (only what you submit)</h3>
 <ul>
-<li><b>What:</b> rating (stars), category, free text, game version, display language, anonymous ID.</li>
+<li><b>What:</b> rating (stars), category, free text, game version, display language, anonymous ID, and your progress at the time of sending (stage number reached, highest party level, highest rarity of gear owned, days since first launch, launch count).</li>
+<li>Progress is numbers only; the contents of your save (such as your item list) are never sent.</li>
 <li>Please do not write personal information in the free-text field. If you do, we will not use it to identify or contact you.</li>
 </ul>
 <h3>2.3 Information handled through Steam</h3>
@@ -126,7 +128,7 @@ footer{margin-top:40px;color:var(--dim);font-size:12px;border-top:1px solid var(
 <ul>
 <li>Save data and its generational backups: <code>%APPDATA%\tsukumo-code-game</code></li>
 <li>Local error log: <code>logs\error.log</code> inside that folder</li>
-<li>Settings (volume, language, consent state, anonymous ID)</li>
+<li>Settings (volume, language, consent state, anonymous ID, first-launch date, launch count)</li>
 </ul>
 <p>These exist only on your device. Deleting the folder removes them (including your save).</p>
 <h2>3. Purposes</h2>
@@ -163,7 +165,7 @@ footer{margin-top:40px;color:var(--dim);font-size:12px;border-top:1px solid var(
 </main>
 <script>
 (function(){
-  var subs={ja:"プライバシーポリシー v1.1",en:"Privacy Policy v1.1"};
+  var subs={ja:"プライバシーポリシー v1.2",en:"Privacy Policy v1.2"};
   function show(l){
     document.querySelectorAll("section[lang]").forEach(function(s){s.hidden=s.id!==l;});
     document.querySelectorAll("nav button").forEach(function(b){b.setAttribute("aria-pressed",String(b.dataset.lang===l));});
